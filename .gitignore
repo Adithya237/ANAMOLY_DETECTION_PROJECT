@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset files
+datasets/
+
+# Output logs
+output/
+
+# Trained models
+models/
+
+# Screenshots
+*.jpg
+*.png
+
+# Streamlit cache
+.streamlit/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env

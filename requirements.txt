@@ -1,0 +1,11 @@
+opencv-python
+ultralytics
+mediapipe
+numpy
+pandas
+scikit-learn
+joblib
+pyttsx3
+python-dotenv
+google-generativeai
+streamlit
